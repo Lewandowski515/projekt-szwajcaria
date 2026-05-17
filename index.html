@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Szwajcaria - projekt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Szwajcaria</h1>
+        <p>Mały projekt o tym, co warto zobaczyć i z czego słynie Szwajcaria.</p>
+    </header>
+
+    <nav>
+        <a href="#miejsca">Co zobaczyć</a>
+        <a href="#popularne">Z czego słynie</a>
+        <a href="#praktyczne">Informacje</a>
+        <a href="#szlaki">Szlaki</a>
+    </nav>
+
+    <main>
+        <section class="wstep">
+            <div>
+                <h2>Krótko o kraju</h2>
+                <p>
+                    Szwajcaria leży w Europie i jest znana głównie z Alp, pięknych jezior,
+                    bardzo dokładnych zegarków, czekolady i sera. Nie należy do Unii Europejskiej,
+                    ale jest jednym z najbardziej rozpoznawalnych krajów na kontynencie.
+                    Stolicą kraju jest Berno, a walutą frank szwajcarski.
+                </p>
+                <button id="kolorBtn">Zmień kolor ramki</button>
+            </div>
+
+            <img src="https://live.staticflickr.com/3010/2678242824_eebe14b1af_o.jpg" alt="Matterhorn w Alpach">
+        </section>
+
+        <section id="miejsca">
+            <h2>Co warto zobaczyć?</h2>
+            <div class="karty">
+                <article class="karta">
+                    <img src="https://live.staticflickr.com/3010/2678242824_eebe14b1af_o.jpg" alt="Matterhorn">
+                    <h3>Matterhorn</h3>
+                    <p>Jedna z najbardziej znanych gór w Alpach. Kojarzy się z Zermatt i widokami jak z pocztówki. Jest też częstym symbolem Szwajcarii.</p>
+                </article>
+
+                <article class="karta">
+                    <img src="https://live.staticflickr.com/5801/30567379816_1a88795e3a_o.jpg" alt="Jezioro w Zurychu">
+                    <h3>Zurych i jezioro</h3>
+                    <p>Zurych to duże miasto, ale obok ma jezioro, więc można połączyć zwiedzanie z odpoczynkiem. Miasto jest też ważnym centrum finansowym.</p>
+                </article>
+
+                <article class="karta">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/37/Swiss_Chocolate_Bars.jpg" alt="Szwajcarska czekolada">
+                    <h3>Fabryki czekolady</h3>
+                    <p>W Szwajcarii można odwiedzić miejsca związane z czekoladą, np. muzea i sklepy firmowe. To dobra atrakcja nawet dla osób, które nie lubią muzeów.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="popularne" class="popularne">
+            <h2>Z czego popularna jest Szwajcaria?</h2>
+            <ul>
+                <li>z Alp i tras narciarskich,</li>
+                <li>z czekolady i sera, szczególnie fondue,</li>
+                <li>z zegarków i banków,</li>
+                <li>z kolei panoramicznych i bardzo ładnych widoków,</li>
+                <li>z neutralności politycznej,</li>
+                <li>z miast takich jak Berno, Genewa, Lucerna i Zurych.</li>
+            </ul>
+        </section>
+
+        <div class="dolny-uklad">
+            <section id="praktyczne" class="praktyczne">
+                <h2>Kilka informacji</h2>
+                <p>
+                    W Szwajcarii mówi się w kilku językach, dlatego w różnych częściach kraju
+                    można usłyszeć niemiecki, francuski albo włoski. Kraj jest dość drogi dla turystów,
+                    ale za to ma bardzo dobrą komunikację i czyste miasta.
+                </p>
+                <div class="male-info">
+                    <p><b>Stolica:</b> Berno</p>
+                    <p><b>Waluta:</b> frank szwajcarski</p>
+                    <p><b>Znane jedzenie:</b> fondue, czekolada, sery</p>
+                </div>
+            </section>
+
+            <section id="szlaki" class="szlaki">
+                <h2>Propozycja szlaku</h2>
+                <p>Wybierz region, w którym jesteś, a strona zaproponuje prosty pomysł na trasę.</p>
+
+                <label for="region">Region:</label>
+                <select id="region">
+                    <option value="zermatt">Zermatt / Matterhorn</option>
+                    <option value="interlaken">Interlaken</option>
+                    <option value="lucerna">Lucerna</option>
+                    <option value="ticino">Ticino</option>
+                    <option value="zurych">Zurych</option>
+                </select>
+
+                <button id="szlakBtn">Pokaż szlak</button>
+
+                <div id="wynikSzlaku" class="wynik-szlaku">
+                    Tutaj pojawi się propozycja szlaku.
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
